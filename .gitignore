@@ -148,6 +148,7 @@ activemq-data/
 
 # SageMath parsed files
 *.sage.py
+*.safetensors
 
 # Environments
 .env
@@ -158,6 +159,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.env.*
 
 # Conda environments
 conda-meta/
@@ -221,3 +223,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+*.gguf
+checkpoints/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,4 +1,5 @@
 # Virtual environments
+rag_env/
 .venv/
 venv/
 

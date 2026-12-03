@@ -19,16 +19,23 @@
 
 | Lab | Topic | Status |
 | --- | --- | --- |
-| 01 | [Machine Learning](./Lab-01-Machine-Learning/) | Pending |
+| 01 | [Machine Learning](./Lab-01-Machine-Learning/) | Completed |
 | 02 | [LLMs in Everyday Life](./Lab-02-LLM-Everyday-Life/) | Pending |
-| 03 | [Tiny Transformer](./Lab-03-Tiny-Transformer/) | Pending |
+| 03 | [Tiny Transformer](./Lab-03-Tiny-Transformer/) | Completed |
 | 04 | [Fine-Tuning](./Lab-04-Fine-Tune/) | Pending |
 | 05 | [RAG Pipeline](./Lab-05-RAG-Pipeline/) | Pending |
 | 06 | [AI Agents](./Lab-06-AI-Agents/) | Pending |
 
 ## Technologies and Tools
 
-<!-- List the technologies actually used in the labs. -->
+- Python 3.12
+- pandas, NumPy
+- NLTK
+- scikit-learn
+- Matplotlib, Seaborn
+- PyTorch
+- Hugging Face Datasets
+- JupyterLab
 
 ## Final Reflection
 

@@ -1,0 +1,21 @@
+{
+  "train_loss": 1.5676383686065674,
+  "validation_loss": 1.5725443422794343,
+  "validation_perplexity": 4.818893523546072,
+  "parameter_count": 80715,
+  "training_minutes": 0.45,
+  "config": {
+    "block_size": 64,
+    "batch_size": 32,
+    "embedding_dim": 64,
+    "num_heads": 2,
+    "num_layers": 2,
+    "feedforward_dim": 128,
+    "dropout": 0.0,
+    "learning_rate": 0.001,
+    "epochs": 15,
+    "steps_per_epoch": 100,
+    "eval_batches": 20
+  },
+  "vocab_size": 75
+}

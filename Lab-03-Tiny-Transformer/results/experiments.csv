@@ -1,0 +1,4 @@
+Experiment,Layers,Heads,Epochs,Steps/epoch,Validation loss,Perplexity,Parameters,Sample
+"2 layers, 2 heads (baseline)",2,2,3,50,2.4361859798431396,11.429365675878294,80715,Once upon a timey and the bount s and anthe bond s t he the t ther he the arasthand lo an s the touly w the wan anand s ane sher he a t 
+"2 layers, 4 heads (more heads)",2,4,3,50,2.432187628746033,11.383758297005288,80715,Once upon a timey and the bount s and antouthe les t s s cam m the he the arasthathelo an s the touly s the w t anand s ane sher than t 
+"4 layers, 2 heads (more layers)",4,2,3,50,2.3758408546447756,10.760057027194955,147659,Once upon a timey and the boure s and anthe bind she s ind t angounge the arasthand lo an say stherly wamous ly and bu the wing soule th
